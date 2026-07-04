@@ -1,0 +1,19 @@
+/* Core Showcase App Styles */
+
+body {
+  background-color: #06020c;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+  background-color: #06020c;
+}
+
